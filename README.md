@@ -1,2 +1,2 @@
-# school--management
+# school-management
 School management 
